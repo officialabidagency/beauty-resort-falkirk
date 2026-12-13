@@ -10,6 +10,9 @@ export const socials = {
 
 export const services = {
   hair: [
+    { name: 'Blow Dry Techniques', price: '£100', description: 'Private one-to-one hair styling training in professional blow dry techniques.', featured: true },
+    { name: 'Curls & Waves Masterclass', price: '£100', description: 'Private one-to-one hair styling training for creating beautiful curls and waves.', featured: true },
+    { name: 'Blow Dry & Curls Masterclass', price: '£150', description: 'Private one-to-one hair styling masterclass combining professional blow dry techniques with curls.', featured: true },
     { name: 'Cut & Blow Dry', price: 'From £35', description: 'Precision cut styled to perfection with a luxury blow dry.' },
     { name: 'Trim / Fringe Trim', price: '£8', description: 'Quick maintenance trim to keep your style sharp.' },
     { name: 'Blow Dry', price: 'From £20', description: 'Smooth, voluminous blow dry for any occasion.' },
@@ -97,6 +100,20 @@ export const services = {
     { name: 'Brow Lamination + Tint', price: '£40', description: 'Laminated, tinted brows for a fuller, perfectly groomed look.' },
   ],
   makeup: [
+    {
+      name: 'Exclusive One-to-One Makeup Masterclass',
+      price: '£250',
+      description: 'Discover the art of flawless makeup with a personalised private lesson.',
+      featured: true,
+      benefits: [
+        'Flawless Base & Foundation Matching',
+        'Contouring & Highlighting',
+        'Eye Makeup & Blending',
+        'Brow Perfection',
+        'Blush, Bronzer & Lips',
+        'Creating Your Own Glam Look',
+      ],
+    },
     { name: 'Party Makeup (Including Lashes)', price: '£35', description: 'Glamorous makeup look complete with strip lashes for any celebration.' },
     { name: 'Bridal Makeup', price: 'From £90', description: 'Timeless, flawless bridal makeup tailored to your vision.' },
     { name: 'Bridal Hair Styling', price: 'Contact for pricing', description: 'Bespoke bridal hairstyling to complement your look.' },
