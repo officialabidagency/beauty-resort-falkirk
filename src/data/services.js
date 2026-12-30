@@ -10,9 +10,30 @@ export const socials = {
 
 export const services = {
   hair: [
-    { name: 'Blow Dry Techniques', price: '£100', description: 'Private one-to-one hair styling training in professional blow dry techniques.', featured: true },
-    { name: 'Curls & Waves Masterclass', price: '£100', description: 'Private one-to-one hair styling training for creating beautiful curls and waves.', featured: true },
-    { name: 'Blow Dry & Curls Masterclass', price: '£150', description: 'Private one-to-one hair styling masterclass combining professional blow dry techniques with curls.', featured: true },
+    {
+      name: 'Blow Dry Techniques',
+      price: '£100',
+      description: 'The Art of Hair Styling — Private One-to-One Training in professional blow dry techniques.',
+      featured: true,
+      badge: 'The Art of Hair Styling',
+      duration: 'Private One-to-One Training',
+    },
+    {
+      name: 'Curls & Waves Masterclass',
+      price: '£100',
+      description: 'The Art of Hair Styling — Private One-to-One Training for creating beautiful curls and waves.',
+      featured: true,
+      badge: 'The Art of Hair Styling',
+      duration: 'Private One-to-One Training',
+    },
+    {
+      name: 'Blow Dry & Curls Masterclass',
+      price: '£150',
+      description: 'The Art of Hair Styling — Private One-to-One Training combining professional blow dry techniques with curls.',
+      featured: true,
+      badge: 'The Art of Hair Styling',
+      duration: 'Private One-to-One Training',
+    },
     { name: 'Cut & Blow Dry', price: 'From £35', description: 'Precision cut styled to perfection with a luxury blow dry.' },
     { name: 'Trim / Fringe Trim', price: '£8', description: 'Quick maintenance trim to keep your style sharp.' },
     { name: 'Blow Dry', price: 'From £20', description: 'Smooth, voluminous blow dry for any occasion.' },
@@ -105,7 +126,9 @@ export const services = {
       price: '£250',
       description: 'Discover the art of flawless makeup with a personalised private lesson.',
       featured: true,
-      benefits: [
+      badge: 'The Art of Makeup ✨',
+      includesTitle: 'Learn professional techniques including:',
+      includes: [
         'Flawless Base & Foundation Matching',
         'Contouring & Highlighting',
         'Eye Makeup & Blending',

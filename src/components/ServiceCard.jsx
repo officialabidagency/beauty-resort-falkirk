@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { useCart } from '../context/CartContext';
 
-export default function ServiceCard({ name, price, description, featured, includes, includesTitle, benefits, addons, hasSteamAddOn, duration }) {
+export default function ServiceCard({ name, price, description, featured, badge, includes, includesTitle, benefits, addons, hasSteamAddOn, duration }) {
   const { addItem, items } = useCart();
   const [steamAddOn, setSteamAddOn] = useState(false);
   const isInCart = items.some((i) => i.name === name);
@@ -16,7 +16,7 @@ export default function ServiceCard({ name, price, description, featured, includ
 
   return (
     <div className={`service-card ${featured ? 'featured' : ''}`} data-aos="fade-up" data-aos-duration="600">
-      {featured && <span className="badge">Most Popular</span>}
+      {featured && <span className="badge">{badge || 'Most Popular'}</span>}
       <h3 className="service-name">{name}</h3>
       <p className="service-desc">{description}</p>
       <span className="service-price">{price}</span>
