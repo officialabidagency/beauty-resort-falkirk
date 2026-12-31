@@ -17,6 +17,7 @@ export const services = {
       featured: true,
       badge: 'The Art of Hair Styling',
       duration: 'Private One-to-One Training',
+      note: 'No certificate provided (personal skills only)',
     },
     {
       name: 'Curls & Waves Masterclass',
@@ -25,6 +26,7 @@ export const services = {
       featured: true,
       badge: 'The Art of Hair Styling',
       duration: 'Private One-to-One Training',
+      note: 'No certificate provided (personal skills only)',
     },
     {
       name: 'Blow Dry & Curls Masterclass',
@@ -33,6 +35,7 @@ export const services = {
       featured: true,
       badge: 'The Art of Hair Styling',
       duration: 'Private One-to-One Training',
+      note: 'No certificate provided (personal skills only)',
     },
     { name: 'Cut & Blow Dry', price: 'From £35', description: 'Precision cut styled to perfection with a luxury blow dry.' },
     { name: 'Trim / Fringe Trim', price: '£8', description: 'Quick maintenance trim to keep your style sharp.' },
@@ -127,6 +130,7 @@ export const services = {
       description: 'Discover the art of flawless makeup with a personalised private lesson.',
       featured: true,
       badge: 'The Art of Makeup ✨',
+      note: 'No certificate provided (personal skills only)',
       includesTitle: 'Learn professional techniques including:',
       includes: [
         'Flawless Base & Foundation Matching',
